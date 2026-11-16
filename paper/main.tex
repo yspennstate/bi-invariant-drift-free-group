@@ -210,6 +210,8 @@ in the funding declaration above.
 \section*{Declaration of generative AI and AI-assisted technologies}
 The paper comes out of Math Brain, an ongoing project on the use of AI systems for research mathematics. In October 2026 OpenAI GPT models, running as research tasks of that project, proposed the counterexample on $\F_{32}$, including the matching argument of Lemma~\ref{lem:reduction} and the bound $\ell_d(\mu)\ge1/4$, and wrote the Lean file. In November 2026 Claude Opus~5.5 (Anthropic), working in Claude Code, checked the proof, extended the estimate to $r\ge3$ through Lemma~\ref{lem:chernoff}, wrote the verification program and wrote the paper. The author directed the work and is responsible for the content of the paper and for decisions concerning its dissemination.
 
+The results rest on the work of others. The question answered here is Problem~4 of Bj\"orklund's notes~\cite{B}. The cancelation norm, its independence of the word chosen and its identification with a conjugation-invariant word norm are due to Brandenbursky, Gal, K\c{e}dra and Marcinkowski~\cite{BGKM}; the direct proofs in Section~\ref{sec:norm} are included for completeness. These results are theirs. The new steps are the counting bound of Lemma~\ref{lem:count} for the words that the random walk can cancel, the large-deviation estimate of Lemma~\ref{lem:chernoff}, and Theorem~\ref{thm:main}, which gives a positive drift for simple random walk on $\F_r$, $r\ge3$, and so a negative answer to the question.
+
 \section*{Data availability}
 No data were used. The code is available at\\ \url{https://github.com/yspennstate/bi-invariant-drift-free-group}.
 
@@ -240,7 +242,7 @@ V.~A.~Kaimanovich and A.~M.~Vershik, Random walks on discrete groups: boundary a
 A.~Karlsson and F.~Ledrappier, Linear drift and Poisson boundary for random walks, \emph{Pure Appl. Math. Q.} \textbf{3} (2007), 1027--1036.
 
 \bibitem{code}
-Y.~Shmalo, Code for ``Positive drift for a bi-invariant metric on a free group'', \url{https://github.com/yspennstate/bi-invariant-drift-free-group}, 2026.
+Y.~Shmalo, Code for ``Positive drift for a bi-invariant metric on a free group'', source code repository, \url{https://github.com/yspennstate/bi-invariant-drift-free-group}, 2026.
 
 \bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026, \url{https://github.com/yspennstate/math-brain-public}.
 
