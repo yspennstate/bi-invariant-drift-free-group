@@ -1,5 +1,7 @@
 # Positive drift for a bi-invariant metric on a free group
 
+Zenodo: [doi:10.5281/zenodo.24063847](https://doi.org/10.5281/zenodo.24063847) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the computations for the following result. Let r >= 3, let mu be the uniform measure on the 2r letters of the free group F_r, and let L(g) be the cancelation norm: the least number of letters that must be deleted from a word representing g so that the remaining word represents the identity. Then d(g, h) = L(g^{-1} h) is a bi-invariant metric on F_r, every letter has length one, and the drift of the mu-random walk with respect to d is at least c_r > 0, where c_r is the root of
